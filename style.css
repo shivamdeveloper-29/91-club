@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fb;
+    padding-bottom: 80px;
+}
+
+.banner{
+    background: linear-gradient(45deg, #8b0000, #b22222);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+}
+
+.wallet{
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+}
+
+.wallet-btns{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.withdraw{
+    background: #ffa500;
+    border: none;
+    padding: 10px;
+    width: 48%;
+    border-radius: 10px;
+    color: white;
+}
+
+.deposit{
+    background: #ff4d4d;
+    border: none;
+    padding: 10px;
+    width: 48%;
+    border-radius: 10px;
+    color: white;
+}
+
+.options{
+    flex: 1;
+    padding: 15px;
+    background: #ffcc70;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.vip{
+    background: #d36cff;
+    color: white;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.menu span.active{
+    color: red;
+    font-weight: bpld;
+}
+
+.title{
+    margin-left: 15px;
+}
+
+.game{
+    height: 120px;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.cricket{background: #4caf50;}
+.mines{background: #673ab7;}
+.aviator{background: #03a9f4;}
+
+.floating{
+    position: fixed;
+    right: 15px;
+    top: 50%;
+    background: #ff9800;
+    width: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: white;
+}
+
+.bottom-nav{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    box-shadow: 0 -3px 10px rgba(0, 0, 0, .1);
+}
+
+.nav{
+    text-align: center;
+    font-size: 12px;
+}
+
+.nav.big{
+    background: #ff3d00;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    margin-top: 25px;
+}
+
+.nav.active{
+    color: red;
+}
